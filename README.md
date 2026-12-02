@@ -1,6 +1,7 @@
-## RScreenRec
+## RScreenRec - simple and compact screen recorder
 
 Record a selected area of the screen (or the full screen) with sound to an MP4 file. A small Windows desktop app with an interface in 10 languages.
+No ads, no time limits, no data collection.
 
 ## Download
 
