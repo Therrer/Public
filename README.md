@@ -1,10 +1,10 @@
-# ScreenRec
+# RScreenRec
 
 Record a selected area of the screen (or the full screen) with sound to an MP4 file. A small Windows desktop app with a PL/EN interface.
 
 ## Download
 
-**[⬇ Download ScreenRec.exe](https://raw.githubusercontent.com/Therrer/Public/refs/heads/main/RScreenRec/RScreenRec-0.3.zip)** (latest version, Windows 10/11)
+**[⬇ Download RScreenRec.zip](https://raw.githubusercontent.com/Therrer/Public/refs/heads/main/RScreenRec-0.3.zip)** (latest version, Windows 10/11)
 
 You don't need to install anything. Download the file and run it, because Python and FFmpeg are built into the .exe. 
 
@@ -43,7 +43,7 @@ If Windows privacy settings block the microphone (*Settings → Privacy & securi
 
 Nagrywanie wybranego obszaru ekranu (lub całego ekranu) z dźwiękiem do pliku MP4.
 
-**[⬇ Pobierz ScreenRec.exe](https://raw.githubusercontent.com/Therrer/Public/refs/heads/main/RScreenRec/RScreenRec-0.3.zip)**. Nie wymaga instalacji: wystarczy pobrać i uruchomić. Interfejs można przełączyć na polski w ustawieniach (*Language*).
+**[⬇ Pobierz RScreenRec.zip](https://raw.githubusercontent.com/Therrer/Public/refs/heads/main/RScreenRec-0.3.zip)**. Nie wymaga instalacji: wystarczy pobrać i uruchomić. Interfejs można przełączyć na polski w ustawieniach (*Language*).
 
 
 Skróty: `Ctrl+Shift+F9` nagrywaj, `Ctrl+Shift+F10` pauza, `Ctrl+Shift+F11` stop, `Ctrl+Shift+F8` zrzut ekranu.
